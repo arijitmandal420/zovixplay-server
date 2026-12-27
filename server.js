@@ -44,7 +44,7 @@ function parsePage(rawPage) {
 }
 
 function isPositiveInt(value) {
-  return /^\d+$/.test(value) && Number.parseInt(value, 10) > 0;
+  const url = new URL(`${TMDB_BASE}${path}`);
 }
 
 async function tmdbFetch(path, params = {}) {
